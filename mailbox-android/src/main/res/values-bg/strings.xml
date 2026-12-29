@@ -1,13 +1,13 @@
 <resources>
-    <string name="app_name">Пощенска кутия на Briar</string>
-    <string name="notification_channel_name">Канал на пощенска кутия на Briar</string>
+    <string name="app_name">Пощенска кутия на KLIQ</string>
+    <string name="notification_channel_name">Канал на пощенска кутия на KLIQ</string>
     <string name="notification_mailbox_title_starting">Пощенската кутия стартира</string>
     <string name="notification_mailbox_content_starting">Стартиране на пощенска кутия…</string>
     <string name="notification_mailbox_title_setup">Настройка на пощенска кутия</string>
-    <string name="notification_mailbox_content_setup">Изчакване на Briar да сканира кода за QR…</string>
-    <string name="notification_mailbox_title_running">Пощенската кутия на Briar работи</string>
+    <string name="notification_mailbox_content_setup">Изчакване на KLIQ да сканира кода за QR…</string>
+    <string name="notification_mailbox_title_running">Пощенската кутия на KLIQ работи</string>
     <string name="notification_mailbox_content_running">Изчаква съобщения…</string>
-    <string name="notification_mailbox_title_offline">Пощенската кутия на Briar е без мрежа</string>
+    <string name="notification_mailbox_title_offline">Пощенската кутия на KLIQ е без мрежа</string>
     <string name="notification_mailbox_content_offline">Изчакване на връзка с интернет…</string>
     <string name="notification_mailbox_content_clock_skew">Изчакване на верен системен часовник…</string>
     <string name="button_continue">Напред</string>
@@ -15,17 +15,17 @@
     <string name="button_back">Назад</string>
 
     <string name="onboarding_0_title">Бъдете на разположение</string>
-    <string name="onboarding_0_description">Пощенската кутия ви помага да поддържате връзка с контактите си и синхронизира съобщенията с Briar.</string>
+    <string name="onboarding_0_description">Пощенската кутия ви помага да поддържате връзка с контактите си и синхронизира съобщенията с KLIQ.</string>
     <string name="onboarding_1_title">Използвайте друго устройство</string>
     <string name="onboarding_1_description">Инсталирайте приложението на пощенската кутия на резервен телефон или таблет като му осигурите захранване и безжична връзка.</string>
     <string name="onboarding_2_title">Доставка на съобщения</string>
-    <string name="onboarding_2_description">Когато пощенската кутия е свързана с интернет, контактите ви могат да ви оставят съобщения, дори ако вашият Briar е без връзка. Пощенската кутия ще получи съобщенията и ще ги препрати към Briar, когато сте свързани.</string>
+    <string name="onboarding_2_description">Когато пощенската кутия е свързана с интернет, контактите ви могат да ви оставят съобщения, дори ако вашият KLIQ е без връзка. Пощенската кутия ще получи съобщенията и ще ги препрати към KLIQ, когато сте свързани.</string>
     <string name="onboarding_3_title">Шифроване</string>
-    <string name="onboarding_3_description">Съобщенията, които преминават през пощенската кутия, са шифровани и не могат да бъдат прочетени от пощенската кутия или от този телефон. Пощенската кутия просто ги препраща към телефона с Briar.</string>
+    <string name="onboarding_3_description">Съобщенията, които преминават през пощенската кутия, са шифровани и не могат да бъдат прочетени от пощенската кутия или от този телефон. Пощенската кутия просто ги препраща към телефона с KLIQ.</string>
 
     <!-- TODO: We might want to copy string from don't kill me lib,
           so translation memory can auto-translate most of them. -->
-    <string name="warning_dozed">Пощенската кутия на Briar не може да работи във фонов режим</string>
+    <string name="warning_dozed">Пощенската кутия на KLIQ не може да работи във фонов режим</string>
     <string name="fix">Поправяне</string>
     <string name="ok">Добре</string>
     <string name="cancel">Отказ</string>
@@ -33,10 +33,10 @@
     <string name="copied">Копирано</string>
 
     <string name="link_title">Свържете посредством код на QR</string>
-    <string name="link_description">Сканирайте кода с Briar</string>
+    <string name="link_description">Сканирайте кода с KLIQ</string>
     <string name="link_menu_title">Като текст</string>
     <string name="link_text_title">Свържете посредством текст</string>
-    <string name="link_text_description">Копирайте текста и го поставете в Briar за настолно устройство:</string>
+    <string name="link_text_description">Копирайте текста и го поставете в KLIQ за настолно устройство:</string>
     <string name="link_cancel">Прекъсване на настройката</string>
 
     <string name="startup_headline">Стартиране на пощенската кутия</string>
@@ -58,19 +58,19 @@
     <string name="stop">Спиране</string>
     <string name="unlink">Прекъсване на връзката</string>
     <string name="unlink_title">Желаете ли да прекъснете връзката с пощенската кутия?</string>
-    <string name="unlink_description">Ако прекъснете връзката с пощенската си кутия, няма да можете да получавате съобщения, докато Briar е без връзка.\n\nСигурни ли сте, че желаете да прекъснете връзката с пощенската си кутия?</string>
+    <string name="unlink_description">Ако прекъснете връзката с пощенската си кутия, няма да можете да получавате съобщения, докато KLIQ е без връзка.\n\nСигурни ли сте, че желаете да прекъснете връзката с пощенската си кутия?</string>
     <string name="confirm_stop_title">Спиране на кутията?</string>
-    <string name="confirm_stop_description">Когато спрете Пощенската кутия, приложението ще се изключи и ще спре получаването на съобщения докато приложението не бъде отворено отново.\n\nВсички съобщения, които вече са били получени, ще бъдат запазени. Briar ще може да ги изтегли, когато отново отворите Пощенската кутия.</string>
+    <string name="confirm_stop_description">Когато спрете Пощенската кутия, приложението ще се изключи и ще спре получаването на съобщения докато приложението не бъде отворено отново.\n\nВсички съобщения, които вече са били получени, ще бъдат запазени. KLIQ ще може да ги изтегли, когато отново отворите Пощенската кутия.</string>
 
     <string name="setup_complete_title">Свързан</string>
-    <string name="setup_complete_description">Пощенската кутия е свързана с Briar.\n\nЗа да е винаги на линия, я дръжте включена в захранване и свързана с безжична мрежа.</string>
+    <string name="setup_complete_description">Пощенската кутия е свързана с KLIQ.\n\nЗа да е винаги на линия, я дръжте включена в захранване и свързана с безжична мрежа.</string>
     <string name="setup_complete_finish">Край</string>
 
     <string name="stopping">Спиране на пощенската кутия…</string>
 
     <string name="wipe_wiping">Изчистване на кутията…</string>
     <string name="wipe_complete_title">Изчистването е завършено</string>
-    <string name="wipe_complete_description">Следващият път, когато имате достъп до устройството с Briar, отворете екрана за настройки на пощенската кутия в приложението, след което докоснете бутона „Прекъсване на връзката“ за да завършите процеса.</string>
+    <string name="wipe_complete_description">Следващият път, когато имате достъп до устройството с KLIQ, отворете екрана за настройки на пощенската кутия в приложението, след което докоснете бутона „Прекъсване на връзката“ за да завършите процеса.</string>
 
     <string name="sorry">Съжаляваме</string>
     <string name="activity_not_found">Не е намерено приложение за това действие</string>

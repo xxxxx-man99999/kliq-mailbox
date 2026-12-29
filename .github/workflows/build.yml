@@ -1,0 +1,25 @@
+name: Build KLIQ Mailbox
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '11'
+          cache: gradle
+      - run: ./gradlew --no-daemon :mailbox-android:assembleDebug
+      - uses: actions/upload-artifact@v6
+        with:
+          name: kliq-mailbox-apk
+          path: mailbox-android/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

@@ -36,7 +36,8 @@ import javax.inject.Inject
  * The QR code format identifier, used to distinguish mailbox QR codes from QR codes used for
  * other purposes.
  */
-private const val FORMAT_ID = 1
+// KLIQ uses its own ID, see MailboxConstants.QR_FORMAT_ID in KLIQ
+private const val FORMAT_ID = 3
 
 /**
  * The QR code format version.

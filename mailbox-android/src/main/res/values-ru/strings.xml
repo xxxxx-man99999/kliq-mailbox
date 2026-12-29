@@ -1,13 +1,13 @@
 <resources>
-    <string name="app_name">Briar Mailbox</string>
-    <string name="notification_channel_name">Канал Briar Mailbox</string>
+    <string name="app_name">KLIQ Mailbox</string>
+    <string name="notification_channel_name">Канал KLIQ Mailbox</string>
     <string name="notification_mailbox_title_starting">Запуск Mailbox</string>
     <string name="notification_mailbox_content_starting">Запуск Mailbox...</string>
     <string name="notification_mailbox_title_setup">Настройка Mailbox</string>
-    <string name="notification_mailbox_content_setup">Ожидание, пока Briar сосканирует QR-код...</string>
-    <string name="notification_mailbox_title_running">Briar Mailbox запущен</string>
+    <string name="notification_mailbox_content_setup">Ожидание, пока KLIQ сосканирует QR-код...</string>
+    <string name="notification_mailbox_title_running">KLIQ Mailbox запущен</string>
     <string name="notification_mailbox_content_running">Ожидание сообщений...</string>
-    <string name="notification_mailbox_title_offline">Briar Mailbox оффлайн</string>
+    <string name="notification_mailbox_title_offline">KLIQ Mailbox оффлайн</string>
     <string name="notification_mailbox_content_offline">Ожидание подключения к интернету...</string>
     <string name="notification_mailbox_content_clock_skew">Ожидание корректировки системных часов...</string>
     <string name="button_continue">Продолжить</string>
@@ -15,17 +15,17 @@
     <string name="button_back">Назад</string>
 
     <string name="onboarding_0_title">Оставайтесь на связи</string>
-    <string name="onboarding_0_description">Mailbox помогает поддерживать связь с вашими контактами и синхронизирует сообщения с Briar.</string>
+    <string name="onboarding_0_description">Mailbox помогает поддерживать связь с вашими контактами и синхронизирует сообщения с KLIQ.</string>
     <string name="onboarding_1_title">Используйте запасное устройство</string>
     <string name="onboarding_1_description">Установите приложение Mailbox на запасной телефон или планшет и оставьте его подключенным к источнику питания и WiFi.</string>
     <string name="onboarding_2_title">Доставка сообщений</string>
-    <string name="onboarding_2_description">Если Mailbox включен, ваши собеседники могут отправлять вам сообщения, даже если ваш Briar выключен.  Mailbox будет получать сообщения и перешлет их в Briar, как только вы появитесь в сети.</string>
+    <string name="onboarding_2_description">Если Mailbox включен, ваши собеседники могут отправлять вам сообщения, даже если ваш KLIQ выключен.  Mailbox будет получать сообщения и перешлет их в KLIQ, как только вы появитесь в сети.</string>
     <string name="onboarding_3_title">Зашифровано</string>
-    <string name="onboarding_3_description">Сообщения, проходящие через Mailbox, шифруются и не могут быть прочитаны ни Mailbox, ни этим устройством. Mailbox просто пересылает их в ваш Briar Messenger.</string>
+    <string name="onboarding_3_description">Сообщения, проходящие через Mailbox, шифруются и не могут быть прочитаны ни Mailbox, ни этим устройством. Mailbox просто пересылает их в ваш KLIQ Messenger.</string>
 
     <!-- TODO: We might want to copy string from don't kill me lib,
           so translation memory can auto-translate most of them. -->
-    <string name="warning_dozed">Briar Mailbox не может работать в фоновом режиме</string>
+    <string name="warning_dozed">KLIQ Mailbox не может работать в фоновом режиме</string>
     <string name="fix">Исправить</string>
     <string name="ok">ОК</string>
     <string name="cancel">Отмена</string>
@@ -33,10 +33,10 @@
     <string name="copied">Скопировано</string>
 
     <string name="link_title">Связать через QR-код</string>
-    <string name="link_description">Сосканируйте этот QR-код с помощью Briar</string>
+    <string name="link_description">Сосканируйте этот QR-код с помощью KLIQ</string>
     <string name="link_menu_title">Показать как текст</string>
     <string name="link_text_title">Связать через текст</string>
-    <string name="link_text_description">Скопируйте и вставьте в Briar Desktop:</string>
+    <string name="link_text_description">Скопируйте и вставьте в KLIQ Desktop:</string>
     <string name="link_cancel">Отменить настройку</string>
 
     <string name="startup_headline">Запуск Mailbox</string>
@@ -58,19 +58,19 @@
     <string name="stop">Остановить</string>
     <string name="unlink">Разъединить</string>
     <string name="unlink_title">Отвязать Mailbox?</string>
-    <string name="unlink_description">Если вы отвяжете свой Mailbox, вы не сможете получать сообщения, пока Briar находится не в сети.\n\nВы уверены, что хотите отвязать Mailbox?</string>
+    <string name="unlink_description">Если вы отвяжете свой Mailbox, вы не сможете получать сообщения, пока KLIQ находится не в сети.\n\nВы уверены, что хотите отвязать Mailbox?</string>
     <string name="confirm_stop_title">Остановить Mailbox?</string>
-    <string name="confirm_stop_description">Когда вы остановите свой Mailbox, приложение выключится и перестанет получать сообщения, пока вы снова не откроете приложение.\n\nВсе уже полученные сообщения будут сохранены. Briar сможет получить их, когда вы снова откроете приложение Mailbox.</string>
+    <string name="confirm_stop_description">Когда вы остановите свой Mailbox, приложение выключится и перестанет получать сообщения, пока вы снова не откроете приложение.\n\nВсе уже полученные сообщения будут сохранены. KLIQ сможет получить их, когда вы снова откроете приложение Mailbox.</string>
 
     <string name="setup_complete_title">Подключено</string>
-    <string name="setup_complete_description">Ваш Mailbox успешно связан с Briar.\n\nПодключите Mailbox к электропитанию и Wi-Fi, чтобы он всегда оставался в сети.</string>
+    <string name="setup_complete_description">Ваш Mailbox успешно связан с KLIQ.\n\nПодключите Mailbox к электропитанию и Wi-Fi, чтобы он всегда оставался в сети.</string>
     <string name="setup_complete_finish">Завершить</string>
 
     <string name="stopping">Остановка Mailbox…</string>
 
     <string name="wipe_wiping">Очистка Mailbox…</string>
     <string name="wipe_complete_title">Очистка выполнена</string>
-    <string name="wipe_complete_description">В следующий раз, когда у вас будет доступ к вашему устройству Briar, откройте экран настроек Mailbox в приложении Briar, затем нажмите кнопку \"Unlink\", чтобы завершить процесс.</string>
+    <string name="wipe_complete_description">В следующий раз, когда у вас будет доступ к вашему устройству KLIQ, откройте экран настроек Mailbox в приложении KLIQ, затем нажмите кнопку \"Unlink\", чтобы завершить процесс.</string>
 
     <string name="sorry">Сожалеем</string>
     <string name="activity_not_found">Приложение для этого действия не найдено</string>

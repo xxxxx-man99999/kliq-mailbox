@@ -1,30 +1,30 @@
 <resources>
-    <string name="app_name">Kuti postare Briar-i</string>
-    <string name="notification_channel_name">Kanal Kutie postare Briar-i</string>
+    <string name="app_name">Kuti postare KLIQ-i</string>
+    <string name="notification_channel_name">Kanal Kutie postare KLIQ-i</string>
     <string name="notification_mailbox_title_starting">Po niset Kutia postare</string>
     <string name="notification_mailbox_content_starting">Po niset kuti postare…</string>
     <string name="notification_mailbox_title_setup">Po ujdiset Kuti postare</string>
-    <string name="notification_mailbox_content_setup">Po pritet që Briar-i të skanojë kodin QR…</string>
-    <string name="notification_mailbox_title_running">Kutia postare e Briar-it po xhiron</string>
+    <string name="notification_mailbox_content_setup">Po pritet që KLIQ-i të skanojë kodin QR…</string>
+    <string name="notification_mailbox_title_running">Kutia postare e KLIQ-it po xhiron</string>
     <string name="notification_mailbox_content_running">Po pritet për mesazhe…</string>
-    <string name="notification_mailbox_title_offline">Kutia postare e Briar-i s’është e lidhur në internet</string>
+    <string name="notification_mailbox_title_offline">Kutia postare e KLIQ-i s’është e lidhur në internet</string>
     <string name="notification_mailbox_content_offline">Po pritet për lidhje në internet…</string>
     <string name="notification_mailbox_content_clock_skew">Po pritet për sahat të saktë të sistemit…</string>
     <string name="button_continue">Vazhdoni</string>
     <string name="button_skip_intro">Anashkalo Hyrjen</string>
     <string name="button_back">Mbrapsht</string>
 
-    <string name="onboarding_0_description">Kutia postare ju ndihmon të mbani lidhjet me kontaktet tuaja dhe njëkohëson mesazhet tuaja në Briar.</string>
+    <string name="onboarding_0_description">Kutia postare ju ndihmon të mbani lidhjet me kontaktet tuaja dhe njëkohëson mesazhet tuaja në KLIQ.</string>
     <string name="onboarding_1_title">Përdor pajisje alternative</string>
     <string name="onboarding_1_description">Instaloni aplikacionin Kuti postare në një telefon apo tablet rezervë dhe lëreni të lidhur në rrjetin e energjisë dhe në atë WiFi.</string>
     <string name="onboarding_2_title">Dërgim mesazhi</string>
-    <string name="onboarding_2_description">Kur Kutia juaj postare është në linjë, kontaktet tuaja mund të lënë mesazhe për ju, edhe në se Briar-i s’është në linjë. Kutia postare do të marrë mesazhet dhe t’ia kalojë ato Briar-it, kur të kaloni në linjë.</string>
+    <string name="onboarding_2_description">Kur Kutia juaj postare është në linjë, kontaktet tuaja mund të lënë mesazhe për ju, edhe në se KLIQ-i s’është në linjë. Kutia postare do të marrë mesazhet dhe t’ia kalojë ato KLIQ-it, kur të kaloni në linjë.</string>
     <string name="onboarding_3_title">I fshehtëzuar</string>
-    <string name="onboarding_3_description">Mesazhet që kalojnë përmes Kutisë postare fshehtëzohen dhe s’mund të lexohen nga Kutia postare, apo ky telefon. Kutia postare thjesht i përcjell ato te telefoni juaj ku keni Briar Messenger.</string>
+    <string name="onboarding_3_description">Mesazhet që kalojnë përmes Kutisë postare fshehtëzohen dhe s’mund të lexohen nga Kutia postare, apo ky telefon. Kutia postare thjesht i përcjell ato te telefoni juaj ku keni KLIQ Messenger.</string>
 
     <!-- TODO: We might want to copy string from don't kill me lib,
           so translation memory can auto-translate most of them. -->
-    <string name="warning_dozed">Kutia Postare Briar s\’qe në gjendje të xhirojë në prapaskenë</string>
+    <string name="warning_dozed">Kutia Postare KLIQ s\’qe në gjendje të xhirojë në prapaskenë</string>
     <string name="fix">Ndreqeni</string>
     <string name="ok">OK</string>
     <string name="cancel">Anuloje</string>
@@ -32,10 +32,10 @@
     <string name="copied">U kopjua</string>
 
     <string name="link_title">Lidhje përmes kodi QR</string>
-    <string name="link_description">Skanojeni këtë kod QR me Briar-in</string>
+    <string name="link_description">Skanojeni këtë kod QR me KLIQ-in</string>
     <string name="link_menu_title">Shfaqe si tekst</string>
     <string name="link_text_title">Lidhje përmes teksti</string>
-    <string name="link_text_description">Kopjojeni këtë dhe ngjiteni te Briar Desktop:</string>
+    <string name="link_text_description">Kopjojeni këtë dhe ngjiteni te KLIQ Desktop:</string>
     <string name="link_cancel">Anuloje Ujdisjen</string>
 
     <string name="startup_headline">Po niset Kuti Postare</string>
@@ -57,13 +57,13 @@
     <string name="stop">Ndale</string>
     <string name="unlink">Shkëpute</string>
     <string name="unlink_title">Të hiqet lidhja për kutinë postare?</string>
-    <string name="unlink_description">Kur e hiqni lidhjen e Kutisë tuaj postare, s’do të jeni në gjendje të merrni mesazhe, teksa Briar-i s’është në linjë.\n\nJeni i sigurt se doni të hiqni lidhjen e Kutisë tuaj postare?</string>
+    <string name="unlink_description">Kur e hiqni lidhjen e Kutisë tuaj postare, s’do të jeni në gjendje të merrni mesazhe, teksa KLIQ-i s’është në linjë.\n\nJeni i sigurt se doni të hiqni lidhjen e Kutisë tuaj postare?</string>
     <string name="confirm_stop_title">Të ndalet Kutia Postare?</string>
-    <string name="confirm_stop_description">Kur e ndalni Kutinë tuaj postare, aplikacioni do të fiket dhe do të reshtë së marri mesazhe, deri sa ta rihapni aplikacionin.\n\nÇfarëdo mesazhesh që janë marrë tashmë, do të ruhen. Briar-i do të jetë në gjendje t’i grumbullojë, kur të rihapni aplikacionin Kuti postare.</string>
+    <string name="confirm_stop_description">Kur e ndalni Kutinë tuaj postare, aplikacioni do të fiket dhe do të reshtë së marri mesazhe, deri sa ta rihapni aplikacionin.\n\nÇfarëdo mesazhesh që janë marrë tashmë, do të ruhen. KLIQ-i do të jetë në gjendje t’i grumbullojë, kur të rihapni aplikacionin Kuti postare.</string>
 
     <string name="setup_complete_title">E lidhur</string>
-    <string name="setup_complete_description">Your Mailbox has been successfully linked with Briar.\n\nKeep your Mailbox connected to power and Wi-Fi so it\'s always online.
-Kutia juaj postare është lidhur me sukses me Briar-in.\n
+    <string name="setup_complete_description">Your Mailbox has been successfully linked with KLIQ.\n\nKeep your Mailbox connected to power and Wi-Fi so it\'s always online.
+Kutia juaj postare është lidhur me sukses me KLIQ-in.\n
 Mbajeni Kutinë tuaj postare të lidhur në rrjet energjie dhe me Wi-Fi, që të jetë përherë në linjë.</string>
     <string name="setup_complete_finish">Përfundoje</string>
 
@@ -71,7 +71,7 @@ Mbajeni Kutinë tuaj postare të lidhur në rrjet energjie dhe me Wi-Fi, që të
 
     <string name="wipe_wiping">Po asgjësohet Kutia Postare…</string>
     <string name="wipe_complete_title">Asgjësimi u plotësua</string>
-    <string name="wipe_complete_description">Herës tjetër që mund të përdorni pajisjen tuaj ku keni Briar-in, ju lutemi, hapni skenën e rregullimeve të Mailbox-it te aplikacioni Briar, mandej prekni butonin“Hiqja lidhjen”, që të plotësohet procesi.</string>
+    <string name="wipe_complete_description">Herës tjetër që mund të përdorni pajisjen tuaj ku keni KLIQ-in, ju lutemi, hapni skenën e rregullimeve të Mailbox-it te aplikacioni KLIQ, mandej prekni butonin“Hiqja lidhjen”, që të plotësohet procesi.</string>
 
     <string name="sorry">Na ndjeni</string>
     <string name="activity_not_found">S’u gjet aplikacion për këtë veprim</string>

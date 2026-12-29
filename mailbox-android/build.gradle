@@ -21,7 +21,7 @@ android {
     namespace "org.briarproject.mailbox"
 
     defaultConfig {
-        applicationId "org.briarproject.mailbox"
+        applicationId "app.kliq.mailbox"
         minSdkVersion 18
         targetSdkVersion 33
         versionCode 10009

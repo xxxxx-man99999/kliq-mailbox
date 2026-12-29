@@ -1,13 +1,13 @@
 <resources>
-    <string name="app_name">Briar Mailbox</string>
-    <string name="notification_channel_name">Kanál Briar Mailbox</string>
+    <string name="app_name">KLIQ Mailbox</string>
+    <string name="notification_channel_name">Kanál KLIQ Mailbox</string>
     <string name="notification_mailbox_title_starting">Mailbox sa spúšťa</string>
     <string name="notification_mailbox_content_starting">Spúštanie Mailbox…</string>
     <string name="notification_mailbox_title_setup">Nastavovanie Mailbox</string>
-    <string name="notification_mailbox_content_setup">Čakanie na Briar, aby naskenoval QR kód...</string>
-    <string name="notification_mailbox_title_running">Briar Mailbox je spustený</string>
+    <string name="notification_mailbox_content_setup">Čakanie na KLIQ, aby naskenoval QR kód...</string>
+    <string name="notification_mailbox_title_running">KLIQ Mailbox je spustený</string>
     <string name="notification_mailbox_content_running">Čakanie na správy...</string>
-    <string name="notification_mailbox_title_offline">Briar Mailbox je offline</string>
+    <string name="notification_mailbox_title_offline">KLIQ Mailbox je offline</string>
     <string name="notification_mailbox_content_offline">Čaká sa na pripojenie k internetu...</string>
     <string name="notification_mailbox_content_clock_skew">Čaká sa na správne systémové hodiny...</string>
     <string name="button_continue">Pokračovať</string>
@@ -15,17 +15,17 @@
     <string name="button_back">Späť</string>
 
     <string name="onboarding_0_title">Buďte na dosah</string>
-    <string name="onboarding_0_description">Mailbox vám pomôže zostať v kontakte s vašimi kontaktmi a synchronizuje vaše správy s aplikáciou Briar.</string>
+    <string name="onboarding_0_description">Mailbox vám pomôže zostať v kontakte s vašimi kontaktmi a synchronizuje vaše správy s aplikáciou KLIQ.</string>
     <string name="onboarding_1_title">Použite náhradné zariadenie</string>
     <string name="onboarding_1_description">Nainštalujte aplikáciu Mailbox do náhradného telefónu alebo tabletu a nechajte ho pripojený k napájaniu a Wi-Fi.</string>
     <string name="onboarding_2_title">Doručenie správy</string>
-    <string name="onboarding_2_description">Keď je váš Mailbox online, vaše kontakty vám môžu zanechať správu, aj keď je váš Briar offline. Schránka bude prijímať správy a po vašom príchode online ich prepošle do Briaru.</string>
+    <string name="onboarding_2_description">Keď je váš Mailbox online, vaše kontakty vám môžu zanechať správu, aj keď je váš KLIQ offline. Schránka bude prijímať správy a po vašom príchode online ich prepošle do KLIQu.</string>
     <string name="onboarding_3_title">Zašifrované</string>
-    <string name="onboarding_3_description">Správy prechádzajúce cez Mailbox sú šifrované a nie je možné ich prečítať v aplikácii Mailbox ani v tomto telefóne. Mailbox ich jednoducho prepošle do vášho telefónu s aplikáciou Briar Messenger.</string>
+    <string name="onboarding_3_description">Správy prechádzajúce cez Mailbox sú šifrované a nie je možné ich prečítať v aplikácii Mailbox ani v tomto telefóne. Mailbox ich jednoducho prepošle do vášho telefónu s aplikáciou KLIQ Messenger.</string>
 
     <!-- TODO: We might want to copy string from don't kill me lib,
           so translation memory can auto-translate most of them. -->
-    <string name="warning_dozed">Briar Mailbox sa nepodarilo spustiť na pozadí</string>
+    <string name="warning_dozed">KLIQ Mailbox sa nepodarilo spustiť na pozadí</string>
     <string name="fix">Opraviť</string>
     <string name="ok">OK</string>
     <string name="cancel">Zrušiť</string>
@@ -33,10 +33,10 @@
     <string name="copied">Skopírované</string>
 
     <string name="link_title">Odkaz cez QR kód</string>
-    <string name="link_description">Naskenujte tento QR kód pomocou aplikácie Briar</string>
+    <string name="link_description">Naskenujte tento QR kód pomocou aplikácie KLIQ</string>
     <string name="link_menu_title">Zobraziť ako text</string>
     <string name="link_text_title">Odkaz cez text</string>
-    <string name="link_text_description">Skopírujte toto a vložte do aplikácie Briar Desktop:</string>
+    <string name="link_text_description">Skopírujte toto a vložte do aplikácie KLIQ Desktop:</string>
     <string name="link_cancel">Zrušiť nastavenie</string>
 
     <string name="startup_headline">Mailbox sa spúšťa</string>
@@ -58,19 +58,19 @@
     <string name="stop">Stop</string>
     <string name="unlink">Odpojiť</string>
     <string name="unlink_title">Odpojiť Mailbox?</string>
-    <string name="unlink_description">Ak odpojíte svoj Mailbox, nebudete môcť prijímať správy, kým je Briar offline.\n\nSte si istí, že chcete odpojiť svoj Mailbox?</string>
+    <string name="unlink_description">Ak odpojíte svoj Mailbox, nebudete môcť prijímať správy, kým je KLIQ offline.\n\nSte si istí, že chcete odpojiť svoj Mailbox?</string>
     <string name="confirm_stop_title">Zastaviť Mailbox?</string>
-    <string name="confirm_stop_description">Keď zastavíte aplikáciu Mailbox, aplikácia sa vypne a prestane prijímať správy, kým ju znova neotvoríte.\n\nVšetky správy, ktoré už boli prijaté, sa uložia. Briar ich bude môcť prijať, keď znovu otvoríte aplikáciu Mailbox.</string>
+    <string name="confirm_stop_description">Keď zastavíte aplikáciu Mailbox, aplikácia sa vypne a prestane prijímať správy, kým ju znova neotvoríte.\n\nVšetky správy, ktoré už boli prijaté, sa uložia. KLIQ ich bude môcť prijať, keď znovu otvoríte aplikáciu Mailbox.</string>
 
     <string name="setup_complete_title">Pripojené</string>
-    <string name="setup_complete_description">Váš Mailbox bol úspešne prepojený s aplikáciou Briar.\n\nUdržujte svoj Mailbox pripojený k napájaniu a Wi-Fi, aby bol vždy online.</string>
+    <string name="setup_complete_description">Váš Mailbox bol úspešne prepojený s aplikáciou KLIQ.\n\nUdržujte svoj Mailbox pripojený k napájaniu a Wi-Fi, aby bol vždy online.</string>
     <string name="setup_complete_finish">Dokončiť</string>
 
     <string name="stopping">Mailbox sa zastavuje...</string>
 
     <string name="wipe_wiping">Čistenie aplikácie Mailbox...</string>
     <string name="wipe_complete_title">Čistenie dokončené</string>
-    <string name="wipe_complete_description">Keď budete mať nabudúce prístup k zariadeniu Briar, otvorte prosím obrazovku nastavení Mailbox v aplikácii Briar a potom ťuknutím na tlačidlo \"Odpojiť\" dokončite tento proces.</string>
+    <string name="wipe_complete_description">Keď budete mať nabudúce prístup k zariadeniu KLIQ, otvorte prosím obrazovku nastavení Mailbox v aplikácii KLIQ a potom ťuknutím na tlačidlo \"Odpojiť\" dokončite tento proces.</string>
 
     <string name="sorry">Prepáčte</string>
     <string name="activity_not_found">Pre túto akciu nebola nájdená žiadna aplikácia</string>
