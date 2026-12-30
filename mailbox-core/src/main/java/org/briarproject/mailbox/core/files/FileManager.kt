@@ -45,7 +45,8 @@ import java.util.concurrent.TimeUnit.DAYS
 import javax.inject.Inject
 
 private val LOG = getLogger(FileManager::class.java)
-internal const val MAX_FILE_SIZE = 1024 * 1024
+// Keep uploads bounded until the Iroh-backed large-blob store is integrated.
+internal const val MAX_FILE_SIZE = 100 * 1024 * 1024
 
 /**
  * Delete stale files older than this value in milliseconds.
