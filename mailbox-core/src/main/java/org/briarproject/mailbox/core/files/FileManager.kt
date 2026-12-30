@@ -103,6 +103,7 @@ class FileRouteManager @Inject constructor(
     private val fileProvider: FileProvider,
     private val randomIdManager: RandomIdManager,
 ) {
+    private val folderLocks = ConcurrentHashMap<String, Any>()
     /**
      * Used by contacts to send files to the owner and by the owner to send files to contacts.
      *
