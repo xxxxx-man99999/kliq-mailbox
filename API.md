@@ -204,6 +204,7 @@ If the folder does not exist or the auth token is not allowed to download from i
 is returned.
 
 Returns `200 OK` if successful with the files' raw bytes in the response body.
+Clients may send an HTTP `Range: bytes=<offset>-` header to resume an interrupted download. The server responds with `206 Partial Content` and the remaining bytes when the range is satisfiable.
 
 ### Delete a file (owner and contacts)
 
