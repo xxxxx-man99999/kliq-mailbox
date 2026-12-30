@@ -3,11 +3,13 @@ package org.briarproject.mailbox.core.files
 import io.ktor.client.call.body
 import io.ktor.client.request.delete
 import io.ktor.client.request.get
+import io.ktor.client.request.header
 import io.ktor.client.request.post
 import io.ktor.client.request.setBody
 import io.ktor.client.statement.HttpResponse
 import io.ktor.client.statement.bodyAsText
 import io.ktor.client.statement.readBytes
+import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode
 import kotlinx.coroutines.runBlocking
 import org.briarproject.mailbox.core.TestUtils.assertTimestampRecent
@@ -192,6 +194,28 @@ class FileManagerIntegrationTest : IntegrationTest() {
         assertEquals("""{"files":[]}""", response.bodyAsText())
         // owner connection got registered
         assertTimestampRecent(metadataManager.ownerConnectionTime.value)
+    }
+
+    @Test
+    fun `get file supports range requests for resumed downloads`(): Unit = runBlocking {
+        val response: HttpResponse = httpClient.post("$baseUrl/files/${contact1.inboxId}") {
+            authenticateWithToken(ownerToken)
+            setBody(bytes)
+        }
+        assertEquals(HttpStatusCode.OK, response.status)
+
+        val files: FileListResponse = httpClient.get("$baseUrl/files/${contact1.inboxId}") {
+            authenticateWithToken(contact1.token)
+        }.body()
+        val fileId = files.files.single().name
+        val offset = 512
+        val ranged: HttpResponse = httpClient.get("$baseUrl/files/${contact1.inboxId}/$fileId") {
+            authenticateWithToken(contact1.token)
+            header(HttpHeaders.Range, "bytes=$offset-")
+        }
+
+        assertEquals(HttpStatusCode.PartialContent, ranged.status)
+        assertArrayEquals(bytes.copyOfRange(offset, bytes.size), ranged.readBytes())
     }
 
     @Test
