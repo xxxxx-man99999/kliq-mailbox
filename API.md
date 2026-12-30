@@ -157,7 +157,7 @@ If the folder does not exist or the auth token is not allowed to upload to it, `
 is returned.
 
 The file content is a raw byte stream in the request body.
-Uploads are limited to 100 MiB per file. Larger video blobs require the planned Iroh-backed storage path and are not supported by this HTTP endpoint yet.
+Uploads are limited to 512 MiB per file. Each contact folder has a 2 GiB aggregate storage quota. Uploads are streamed to a temporary file and moved into place only after the complete request succeeds; failed or over-quota uploads are discarded. Folder quota checks and uploads are serialized per folder. Stored files expire after 30 days of inactivity.
 The mailbox chooses a random string for the file ID (32 hex encoded bytes).
 Returns `200 OK` if upload was successful (no `201` as the uploader does not need to know the `$fileName`).
 
