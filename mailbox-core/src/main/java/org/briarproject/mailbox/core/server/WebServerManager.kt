@@ -27,6 +27,7 @@ import io.ktor.server.engine.embeddedServer
 import io.ktor.server.netty.Netty
 import io.ktor.server.plugins.callloging.CallLogging
 import io.ktor.server.plugins.contentnegotiation.ContentNegotiation
+import io.ktor.server.plugins.partialcontent.PartialContent
 import kotlinx.coroutines.runBlocking
 import org.briarproject.mailbox.core.contacts.ContactsManager
 import org.briarproject.mailbox.core.files.FileRouteManager
@@ -57,6 +58,7 @@ internal class WebServerManagerImpl @Inject constructor(
     private val server by lazy {
         embeddedServer(Netty, 0, watchPaths = emptyList()) {
             install(CallLogging)
+            install(PartialContent)
             install(Authentication) {
                 bearer {
                     authenticationFunction = { token ->
