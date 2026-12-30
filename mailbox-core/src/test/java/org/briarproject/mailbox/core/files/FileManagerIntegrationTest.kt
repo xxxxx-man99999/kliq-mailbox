@@ -67,7 +67,7 @@ class FileManagerIntegrationTest : IntegrationTest() {
 
     @Test
     fun `post new file rejects large file`(): Unit = runBlocking {
-        val maxBytes = Random.nextBytes(MAX_FILE_SIZE + 1)
+        val maxBytes = Random.nextBytes(MAX_FILE_SIZE.toInt() + 1)
         // owner uploads a file above limit
         val response: HttpResponse = httpClient.post("$baseUrl/files/${contact1.inboxId}") {
             authenticateWithToken(ownerToken)
@@ -80,7 +80,7 @@ class FileManagerIntegrationTest : IntegrationTest() {
 
     @Test
     fun `post new file with max size gets accepted`(): Unit = runBlocking {
-        val maxBytes = Random.nextBytes(MAX_FILE_SIZE)
+        val maxBytes = Random.nextBytes(MAX_FILE_SIZE.toInt())
         // owner uploads the file
         val response: HttpResponse = httpClient.post("$baseUrl/files/${contact1.inboxId}") {
             authenticateWithToken(ownerToken)
