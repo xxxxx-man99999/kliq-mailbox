@@ -41,12 +41,14 @@ import org.briarproject.mailbox.core.system.RandomIdManager
 import org.slf4j.LoggerFactory.getLogger
 import java.io.InputStream
 import java.io.OutputStream
-import java.util.concurrent.TimeUnit.DAYS
+import java.util.concurrent.ConcurrentHashMap\nimport java.util.concurrent.TimeUnit.DAYS
 import javax.inject.Inject
 
 private val LOG = getLogger(FileManager::class.java)
-// Keep uploads bounded until the Iroh-backed large-blob store is integrated.
-internal const val MAX_FILE_SIZE = 100 * 1024 * 1024
+// Large video blobs are still streamed through the authenticated mailbox file API.
+// Keep both per-object and per-contact-folder storage bounded.
+internal const val MAX_FILE_SIZE = 512L * 1024 * 1024
+internal const val MAX_FOLDER_SIZE = 2L * 1024 * 1024 * 1024
 
 /**
  * Delete stale files older than this value in milliseconds.
@@ -117,35 +119,49 @@ class FileRouteManager @Inject constructor(
 
         val fileId = randomIdManager.getNewRandomId()
         withContext(Dispatchers.IO) {
-            val tmpFile = fileProvider.getTemporaryFile(fileId)
-            tmpFile.outputStream().use { outputStream ->
-                call.receiveStream().use { inputStream ->
-                    try {
-                        copyFile(inputStream, outputStream)
-                    } catch (e: Exception) {
-                        tmpFile.delete()
-                        throw e
+            synchronized(folderLocks.computeIfAbsent(folderId) { Any() }) {
+                val folder = fileProvider.getFolder(folderId)
+                val used = folder.listFiles()?.filter { it.isFile }?.sumOf { it.length() } ?: 0L
+                if (used >= MAX_FOLDER_SIZE) {
+                    throw BadRequestException("Folder storage quota exceeded.")
+                }
+                val tmpFile = fileProvider.getTemporaryFile(fileId)
+                try {
+                    tmpFile.outputStream().use { outputStream ->
+                        call.receiveStream().use { inputStream ->
+                            copyFile(inputStream, outputStream, MAX_FOLDER_SIZE - used)
+                        }
                     }
+                    val file = fileProvider.getFile(folderId, fileId)
+                    if (!tmpFile.renameTo(file)) error("Error moving file")
+                } catch (e: Exception) {
+                    tmpFile.delete()
+                    throw e
                 }
             }
-            val file = fileProvider.getFile(folderId, fileId)
-            if (!tmpFile.renameTo(file)) error("Error moving file")
         }
 
         call.respond(HttpStatusCode.OK)
     }
 
-    private fun copyFile(inputStream: InputStream, outputStream: OutputStream) {
-        var bytesCopied: Long = 0
+    private fun copyFile(
+        inputStream: InputStream,
+        outputStream: OutputStream,
+        remainingFolderQuota: Long,
+    ) {
+        var bytesCopied = 0L
         val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
-        var bytes = inputStream.read(buffer)
-        while (bytes >= 0) {
+        while (true) {
+            val bytes = inputStream.read(buffer)
+            if (bytes == -1) break
             if (bytesCopied + bytes > MAX_FILE_SIZE) {
                 throw BadRequestException("File larger than allowed.")
             }
+            if (bytesCopied + bytes > remainingFolderQuota) {
+                throw BadRequestException("Folder storage quota exceeded.")
+            }
             outputStream.write(buffer, 0, bytes)
             bytesCopied += bytes
-            bytes = inputStream.read(buffer)
         }
     }
 
