@@ -140,11 +140,11 @@ class FileRouteManager @Inject constructor(
         val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
         var bytes = inputStream.read(buffer)
         while (bytes >= 0) {
-            outputStream.write(buffer, 0, bytes)
-            bytesCopied += bytes
-            if (bytesCopied > MAX_FILE_SIZE) {
+            if (bytesCopied + bytes > MAX_FILE_SIZE) {
                 throw BadRequestException("File larger than allowed.")
             }
+            outputStream.write(buffer, 0, bytes)
+            bytesCopied += bytes
             bytes = inputStream.read(buffer)
         }
     }
