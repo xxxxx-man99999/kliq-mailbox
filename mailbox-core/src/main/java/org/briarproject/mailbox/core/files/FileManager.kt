@@ -41,7 +41,8 @@ import org.briarproject.mailbox.core.system.RandomIdManager
 import org.slf4j.LoggerFactory.getLogger
 import java.io.InputStream
 import java.io.OutputStream
-import java.util.concurrent.ConcurrentHashMap\nimport java.util.concurrent.TimeUnit.DAYS
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.TimeUnit.DAYS
 import javax.inject.Inject
 
 private val LOG = getLogger(FileManager::class.java)
