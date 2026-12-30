@@ -17,21 +17,7 @@ jobs:
           distribution: temurin
           java-version: '11'
           cache: gradle
-      - name: Refresh dependency verification metadata and build
-        run: ./gradlew --no-daemon --write-verification-metadata sha256 :mailbox-core:test :mailbox-android:assembleDebug
-      - name: Show Ktor verification entries for review
-        if: always()
-        run: |
-          python3 - <<'PY'
-          import xml.etree.ElementTree as ET
-          p = 'gradle/verification-metadata.xml'
-          root = ET.parse(p).getroot()
-          ns = {'g': 'https://schema.gradle.org/dependency-verification'}
-          wanted = {'ktor-server-conditional-headers', 'ktor-server-conditional-headers-jvm', 'ktor-server-partial-content', 'ktor-server-partial-content-jvm'}
-          for c in root.findall('.//g:component', ns):
-              if c.get('name') in wanted and c.get('version') == '2.3.1':
-                  print(ET.tostring(c, encoding='unicode'))
-          PY
+      - run: ./gradlew --no-daemon :mailbox-core:test :mailbox-android:assembleDebug
       - uses: actions/upload-artifact@v6
         with:
           name: kliq-mailbox-apk
